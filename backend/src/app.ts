@@ -2,8 +2,8 @@ import express from 'express';
 import rateLimit from 'express-rate-limit';
 import multer from 'multer';
 import { z } from 'zod';
-import { requireAdmin, type AuthRequest } from './middleware/auth.ts';
-import { adminAuth } from './lib/firebase-admin.ts';
+import { requireAdmin, type AuthRequest } from './middleware/auth.js';
+import { adminAuth } from './lib/firebase-admin.js';
 import {
   createAdminSessionToken,
   createAssetPassToken,
@@ -12,7 +12,7 @@ import {
   verifyAdminSessionToken,
   verifyAssetPassToken,
   verifyPassword,
-} from './lib/admin-session.ts';
+} from './lib/admin-session.js';
 import {
   contactFormSchema,
   detectDocumentMimeFromUpload,
@@ -24,7 +24,7 @@ import {
   resumeMetadataSchema,
   sanitizeFilename,
   siteContentSchema,
-} from './lib/validation.ts';
+} from './lib/validation.js';
 import {
   claimInitialAdminPasswordCredential,
   createContactMessage,
@@ -63,7 +63,7 @@ import {
   updateProject,
   updateSiteContent,
   upsertAdminPasswordCredential,
-} from './db/repository.ts';
+} from './db/repository.js';
 
 export function createApiApp(): express.Express {
 const app = express();

@@ -1,12 +1,12 @@
 import type { Request, Response, NextFunction } from 'express';
 import type { DecodedIdToken } from 'firebase-admin/auth';
 import { eq } from 'drizzle-orm';
-import { adminAuth } from '../lib/firebase-admin.ts';
-import { verifyAdminSessionToken } from '../lib/admin-session.ts';
-import { db } from '../db/index.ts';
-import { isMongoEnabled } from '../db/mongo.ts';
-import { findOrUpsertAdminProfile } from '../db/mongo-repository.ts';
-import { adminProfiles } from '../db/schema.ts';
+import { adminAuth } from '../lib/firebase-admin.js';
+import { verifyAdminSessionToken } from '../lib/admin-session.js';
+import { db } from '../db/index.js';
+import { isMongoEnabled } from '../db/mongo.js';
+import { findOrUpsertAdminProfile } from '../db/mongo-repository.js';
+import { adminProfiles } from '../db/schema.js';
 
 export interface AuthRequest extends Request {
   user?: DecodedIdToken;

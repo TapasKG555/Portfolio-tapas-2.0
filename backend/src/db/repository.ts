@@ -1,8 +1,8 @@
 import crypto from 'node:crypto';
 import { and, asc, desc, eq, ilike, or, sql } from 'drizzle-orm';
-import { db } from './index.ts';
-import { isMongoEnabled } from './mongo.ts';
-import * as mongoRepo from './mongo-repository.ts';
+import { db } from './index.js';
+import { isMongoEnabled } from './mongo.js';
+import * as mongoRepo from './mongo-repository.js';
 import {
   contactMessages,
   portfolioDocuments,
@@ -10,7 +10,7 @@ import {
   resumeDocuments,
   siteSettings,
   storedFiles,
-} from './schema.ts';
+} from './schema.js';
 import {
   DEFAULT_HERO_IMAGE_URL,
   DEFAULT_PROJECTS,
@@ -25,7 +25,7 @@ import {
   type ShareLinkAccessType,
   type ShareLinkDTO,
   type SiteContent,
-} from '../shared/constants.ts';
+} from '../shared/constants.js';
 
 let seedPromise: Promise<void> | null = null;
 

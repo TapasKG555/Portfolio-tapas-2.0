@@ -9,7 +9,7 @@ const __dirname = path.dirname(__filename);
 // (does not override already-set platform/runtime environment variables)
 dotenv.config({ path: path.resolve(__dirname, '../../.env') });
 
-const { createApiApp } = await import('./app.ts');
+const { createApiApp } = await import('./app.js');
 
 const app = createApiApp();
 const PORT = Number(process.env['PORT']) || 3000;

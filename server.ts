@@ -10,7 +10,7 @@ const __dirname = path.dirname(__filename);
 // Load the single root-level .env (does not override runtime Secrets injected by hosting)
 dotenv.config({ path: path.resolve(__dirname, '.env') });
 
-const { createApiApp } = await import('./backend/src/app.ts');
+const { createApiApp } = await import('./backend/src/app.js');
 
 const app = createApiApp();
 const PORT = Number(process.env['PORT']) || 3000;

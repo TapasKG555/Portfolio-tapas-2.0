@@ -1,7 +1,7 @@
 import crypto from 'node:crypto';
 import { Readable } from 'node:stream';
 import { ObjectId } from 'mongodb';
-import { getMongoBucket, getMongoDb } from './mongo.ts';
+import { getMongoBucket, getMongoDb } from './mongo.js';
 import {
   DEFAULT_HERO_IMAGE_URL,
   DEFAULT_PROJECTS,
@@ -16,7 +16,7 @@ import {
   type ShareLinkAccessType,
   type ShareLinkDTO,
   type SiteContent,
-} from '../shared/constants.ts';
+} from '../shared/constants.js';
 
 interface StoredFileDoc {
   _id: string;
